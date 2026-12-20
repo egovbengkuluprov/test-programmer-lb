@@ -15,7 +15,7 @@ Seleksi dilaksanakan menggunakan metode **Project-Based Technical Assessment**, 
 
 Melalui metode ini, peserta diharapkan mampu menunjukkan kemampuan dalam memahami permasalahan, menganalisis kebutuhan, menentukan pendekatan teknis, mengimplementasikan solusi, serta mempertanggungjawabkan hasil pekerjaan.
 
-Peserta diperbolehkan menggunakan Artificial Intelligence (AI) selama proses pengerjaan. Penilaian tidak hanya berfokus pada hasil akhir, tetapi juga pada pemahaman peserta terhadap solusi yang dikembangkan.
+Peserta diperbolehkan menggunakan AI selama proses pengerjaan. Penilaian tidak hanya berfokus pada hasil akhir, tetapi juga pada pemahaman peserta terhadap solusi yang dikembangkan.
 
 ## 2. Formasi yang Dibuka
 
@@ -43,11 +43,11 @@ Memiliki kemampuan mengembangkan aplikasi mobile menggunakan Flutter dan Dart, t
 
 Seleksi menggunakan studi kasus yang berkaitan dengan kebutuhan sistem informasi pemerintahan.
 
-| No. | Posisi | Pilihan Studi Kasus | Fokus Utama |
-|---|---|---|---|
-| 1 | Laravel Fullstack Developer | E-TPP ASN *(pilihan)* | Backend, database, API, dan logika bisnis |
-| 2 | Laravel Fullstack Developer | E-Kinerja ASN *(pilihan)* | Analisis sistem, frontend, workflow, dan backend |
-| 3 | Flutter Mobile Developer | E-Absensi ASN | Aplikasi mobile dan integrasi data |
+| No. | Posisi | Pilihan Studi Kasus | 
+|---|---|---|
+| 1 | Laravel Fullstack Developer | E-TPP ASN *(pilihan)* |
+| 2 | Laravel Fullstack Developer | E-Kinerja ASN *(pilihan)* |
+| 3 | Flutter Mobile Developer | E-Absensi ASN |
 
 ### Dokumen Soal
 
@@ -59,29 +59,7 @@ Peserta dapat membuka dokumen soal sesuai posisi yang dilamar serta studi kasus 
 
 Peserta wajib membaca seluruh instruksi dan ketentuan yang terdapat pada dokumen soal sebelum memulai pengerjaan.
 
-## 4. Metode dan Tahapan Seleksi
-
-Seleksi dilaksanakan melalui tahapan berikut:
-
-1. **Pembacaan Studi Kasus**  
-   Peserta membaca petunjuk teknis, memilih studi kasus (jika melamar posisi dengan opsi pilihan), dan memahami kebutuhan pada dokumen soal.
-
-2. **Technical Assessment**  
-   Peserta mengerjakan studi kasus secara mandiri dalam waktu yang telah ditentukan.
-
-3. **Pengumpulan Hasil**  
-   Peserta mengumpulkan source code, dokumentasi, dan hasil implementasi melalui GitHub.
-
-4. **Evaluasi Teknis**  
-   Tim penilai melakukan pemeriksaan terhadap hasil pekerjaan berdasarkan aspek dan kriteria penilaian.
-
-5. **Technical Review**  
-   Peserta mengikuti sesi demonstrasi, presentasi singkat, dan tanya jawab teknis.
-
-6. **Penilaian Akhir**  
-   Tim penilai melakukan rekapitulasi hasil penilaian untuk menentukan hasil asesmen teknis.
-
-## 5. Waktu Pengerjaan
+## 4. Waktu Pengerjaan
 
 Pelaksanaan asesmen teknis diberikan dalam waktu terbatas agar peserta dapat menunjukkan kemampuan analisis, pengambilan keputusan, dan implementasi solusi secara langsung.
 
@@ -105,9 +83,9 @@ Ketentuan pelaksanaan:
 
 Tanggal, jam pelaksanaan, serta jadwal Technical Review akan diinformasikan secara terpisah oleh panitia.
 
-## 6. Aturan Pengerjaan
+## 5. Aturan Pengerjaan
 
-### 6.1. Ketentuan Umum
+### 5.1. Ketentuan Umum
 
 1. Peserta hanya mengerjakan satu studi kasus sesuai posisi yang dilamar dan pilihan yang ditetapkan.
 2. Pengerjaan dilakukan secara mandiri.
@@ -118,32 +96,7 @@ Tanggal, jam pelaksanaan, serta jadwal Technical Review akan diinformasikan seca
 7. Peserta wajib memastikan hasil pekerjaan dapat diperiksa dan diuji oleh tim penilai.
 8. Peserta tidak diperkenankan melakukan tindakan yang bertujuan mengganggu, merusak, atau mengakses sistem dan data di luar kebutuhan asesmen.
 
-### 6.2. Penggunaan Artificial Intelligence (AI)
-
-**Penggunaan AI diperbolehkan selama proses pengerjaan.**
-
-Peserta diperbolehkan menggunakan AI coding assistant maupun tools AI lainnya untuk membantu:
-
-- Memahami dan menganalisis permasalahan.
-- Menyusun rancangan solusi dan arsitektur aplikasi.
-- Menulis dan memperbaiki kode program.
-- Membantu proses debugging.
-- Membuat dokumentasi.
-- Menyusun skenario dan membantu pengujian.
-
-Ketentuan penggunaan AI:
-
-1. Peserta bebas menggunakan tools AI yang tersedia.
-2. Peserta tetap bertanggung jawab atas seluruh hasil pekerjaan.
-3. Peserta wajib memahami kode dan solusi yang dikumpulkan.
-4. Peserta wajib mencantumkan penggunaan AI dalam file `AI_USAGE.md`.
-5. Peserta harus mampu menjelaskan bagian pekerjaan yang dibuat atau dibantu oleh AI.
-6. Peserta tidak diperkenankan menyerahkan hasil pekerjaan yang tidak dipahami.
-7. Tim penilai dapat meminta peserta menjelaskan, memperbaiki, atau mengubah bagian tertentu dari kode yang telah dibuat.
-
-Penggunaan AI tidak mengurangi nilai peserta. Penilaian tetap didasarkan pada ketepatan solusi, kualitas implementasi, kemampuan analisis, dan pemahaman teknis.
-
-### 6.3. Kebebasan Pendekatan Teknis
+### 5.2. Kebebasan Pendekatan Teknis
 
 Peserta tidak diwajibkan menggunakan satu solusi atau pendekatan teknis tertentu.
 
@@ -160,11 +113,11 @@ Setiap keputusan teknis harus memiliki alasan yang jelas dan dapat dipertanggung
 
 Solusi yang berbeda tetap dapat memperoleh penilaian yang baik selama mampu menjawab kebutuhan studi kasus dan dapat dijelaskan secara teknis.
 
-## 7. Ketentuan Pengumpulan Melalui GitHub
+## 6. Ketentuan Pengumpulan Melalui GitHub
 
 Seluruh hasil pekerjaan wajib dikumpulkan melalui GitHub.
 
-### 7.1. Repository
+### 6.1. Repository
 
 Peserta wajib membuat repository GitHub tersendiri untuk hasil pengerjaan.
 
@@ -178,11 +131,9 @@ Contoh:
 - `seleksi-laravel-ekinerja-nama-peserta`
 - `seleksi-flutter-eabsensi-nama-peserta`
 
-Repository dapat menggunakan pengaturan Public atau Private.
+Repository dapat menggunakan pengaturan Public.
 
-Apabila menggunakan Private, peserta wajib memberikan akses kepada akun GitHub yang ditentukan oleh panitia.
-
-### 7.2. Berkas yang Wajib Dikumpulkan
+### 6.2. Berkas yang Wajib Dikumpulkan
 
 Setiap repository sekurang-kurangnya harus memiliki:
 
@@ -190,11 +141,10 @@ Setiap repository sekurang-kurangnya harus memiliki:
 |---|---|---|
 | 1 | Source Code | Seluruh kode program hasil pengerjaan |
 | 2 | README.md | Petunjuk instalasi, konfigurasi, dan menjalankan aplikasi |
-| 3 | AI_USAGE.md | Keterangan penggunaan AI |
-| 4 | Dokumentasi teknis | Penjelasan arsitektur, database, atau keputusan teknis apabila relevan |
-| 5 | Screenshot | Bukti hasil implementasi dan tampilan aplikasi apabila diperlukan |
+| 3 | Dokumentasi teknis | Penjelasan arsitektur, database, atau keputusan teknis apabila relevan |
+| 4 | Screenshot | Bukti hasil implementasi dan tampilan aplikasi apabila diperlukan |
 
-### 7.3. Ketentuan Tambahan
+### 6.3. Ketentuan Tambahan
 
 1. Repository harus dapat diakses oleh tim penilai.
 2. Source code harus tersusun dengan baik.
@@ -204,17 +154,17 @@ Setiap repository sekurang-kurangnya harus memiliki:
 6. Pastikan seluruh dependensi dan kebutuhan untuk menjalankan aplikasi dijelaskan.
 7. Peserta wajib memastikan tautan repository yang dikumpulkan merupakan tautan yang benar.
 
-## 8. Aspek dan Bobot Penilaian
+## 7. Aspek dan Bobot Penilaian
 
 Penilaian dilakukan berdasarkan lima aspek utama berikut:
 
 | No. | Aspek Penilaian | Bobot |
 |---|---|---:|
 | 1 | Problem Solving dan Analytical Thinking | 20% |
-| 2 | Implementasi Teknis dan Fungsionalitas | 35% |
-| 3 | Arsitektur dan Kualitas Kode | 15% |
-| 4 | Dokumentasi dan Pengelolaan GitHub | 10% |
-| 5 | Pemahaman Teknis dan Technical Review | 20% |
+| 2 | Implementasi Teknis dan Fungsionalitas | 25% |
+| 3 | Arsitektur dan Kualitas Kode | 10% |
+| 4 | Dokumentasi dan Pengelolaan GitHub | 5% |
+| 5 | Pemahaman Teknis dan Technical Review | 40% |
 | | **Total** | **100%** |
 
 ### Penjelasan Aspek Penilaian
@@ -223,39 +173,45 @@ Penilaian dilakukan berdasarkan lima aspek utama berikut:
 
 Menilai kemampuan peserta memahami permasalahan, menganalisis kebutuhan, menentukan prioritas, dan merancang solusi yang tepat.
 
-**2. Implementasi Teknis dan Fungsionalitas (35%)**
+**2. Implementasi Teknis dan Fungsionalitas (25%)**
 
 Menilai kualitas implementasi, kesesuaian fungsi, ketepatan logika, validasi, serta kemampuan aplikasi menyelesaikan permasalahan yang diberikan.
 
-**3. Arsitektur dan Kualitas Kode (15%)**
+**3. Arsitektur dan Kualitas Kode (10%)**
 
 Menilai struktur kode, pemisahan tanggung jawab, keterbacaan, kemudahan pemeliharaan, dan penerapan praktik pengembangan yang baik.
 
-**4. Dokumentasi dan Pengelolaan GitHub (10%)**
+**4. Dokumentasi dan Pengelolaan GitHub (5%)**
 
 Menilai kelengkapan dokumentasi, kemudahan menjalankan aplikasi, kerapian repository, dan kejelasan instruksi penggunaan.
 
-**5. Pemahaman Teknis dan Technical Review (20%)**
+**5. Pemahaman Teknis dan Technical Review (40%)**
 
 Menilai kemampuan peserta menjelaskan solusi, memahami kode, menjawab pertanyaan teknis, serta melakukan perubahan atau perbaikan sederhana apabila diminta.
 
-### 8.1. Ketentuan Nilai Minimum
+### 7.1. Ketentuan Nilai Minimum
 
-Peserta harus memenuhi ketentuan nilai minimum berikut:
+**A. Syarat Mengikuti Wawancara (Pemahaman Teknis dan Technical Review)**
+
+Peserta yang berhak mengikuti tahap wawancara pada hari terpisah adalah peserta yang memenuhi ketentuan nilai minimum berikut dari hasil evaluasi Technical Assessment:
+
+| Kriteria | Nilai Minimum |
+|---|---:|
+| Nilai akumulasi 4 aspek Technical Assessment (Problem Solving, Implementasi Teknis, Arsitektur & Kualitas Kode, serta Dokumentasi & GitHub) | 70 |
+
+**B. Syarat Kelulusan Akhir**
 
 | Kriteria | Nilai Minimum |
 |---|---:|
 | Nilai akhir keseluruhan | 70 |
-| Implementasi Teknis dan Fungsionalitas | 60 |
-| Pemahaman Teknis dan Technical Review | 60 |
 
 Nilai akhir dihitung berdasarkan akumulasi nilai setiap aspek sesuai bobot yang telah ditetapkan.
 
 Memenuhi nilai minimum tidak secara otomatis menjamin peserta diterima. Hasil akhir tetap mempertimbangkan kebutuhan formasi dan keputusan pihak yang berwenang.
 
-## 9. Technical Review
+## 8. Wawancara (Pemahaman Teknis dan Technical Review)
 
-Setelah pengerjaan selesai, peserta dapat diminta mengikuti sesi Technical Review bersama tim penilai.
+Sesi wawancara (Pemahaman Teknis dan Technical Review) dilaksanakan pada **hari terpisah** setelah hasil evaluasi teknis diumumkan. Hanya peserta yang **memenuhi ketentuan nilai minimum** pada tahap Technical Assessment yang berhak mengikuti sesi ini.
 
 Sesi ini bertujuan memastikan peserta memahami solusi dan hasil implementasi yang telah dikumpulkan.
 
@@ -272,7 +228,7 @@ Peserta diharapkan mampu:
 
 Tim penilai dapat memberikan pertanyaan atau skenario tambahan untuk menguji pemahaman peserta terhadap solusi yang dikembangkan.
 
-## 10. Prinsip Penilaian
+## 9. Prinsip Penilaian
 
 Seleksi ini tidak bertujuan mencari peserta yang hanya mampu mengikuti instruksi atau menghasilkan tampilan aplikasi yang menarik.
 
@@ -290,7 +246,7 @@ Solusi yang berbeda tetap dapat memperoleh penilaian yang baik selama:
 
 Penilaian lebih mengutamakan kualitas pemikiran, ketepatan solusi, dan pemahaman teknis daripada sekadar banyaknya fitur atau kompleksitas teknologi yang digunakan.
 
-## 11. Penyelenggara dan Pendamping Teknis
+## 10. Penyelenggara dan Pendamping Teknis
 
 **Penyelenggara**
 
