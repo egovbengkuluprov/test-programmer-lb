@@ -166,8 +166,7 @@ Peserta wajib menyertakan:
 1. Source code Flutter.
 2. README.md berisi petunjuk instalasi dan menjalankan aplikasi.
 3. Penjelasan pendekatan state management.
-4. AI_USAGE.md apabila menggunakan AI.
-5. Screenshot hasil implementasi apabila diperlukan.
+4. Screenshot hasil implementasi apabila diperlukan.
 
 Aplikasi harus dapat dijalankan pada emulator atau perangkat Android.
 
@@ -212,10 +211,9 @@ Peserta dapat menggunakan AI untuk membantu analisis, perancangan UI, penulisan 
 
 Peserta wajib:
 
-1. Mencantumkan penggunaan AI dalam `AI_USAGE.md`.
-2. Memahami kode yang dihasilkan.
-3. Mampu menjelaskan alur presensi dan pengelolaan state.
-4. Mampu melakukan perubahan sederhana apabila diminta tim penilai.
+1. Memahami kode yang dihasilkan.
+2. Mampu menjelaskan alur presensi dan pengelolaan state.
+3. Mampu melakukan perubahan sederhana apabila diminta tim penilai.
 
 Penggunaan AI tidak mengurangi nilai selama peserta mampu mempertanggungjawabkan hasil pekerjaan.
 

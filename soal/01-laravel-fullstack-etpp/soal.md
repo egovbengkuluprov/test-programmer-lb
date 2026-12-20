@@ -198,8 +198,7 @@ Peserta juga wajib menyertakan:
 2. Database migration.
 3. Seeder atau data contoh agar aplikasi mudah diuji.
 4. README.md berisi petunjuk instalasi dan menjalankan aplikasi.
-5. AI_USAGE.md apabila menggunakan AI.
-6. Screenshot hasil implementasi apabila diperlukan.
+5. Screenshot hasil implementasi apabila diperlukan.
 
 ## 8. Batasan Pengerjaan
 
@@ -237,10 +236,9 @@ Peserta dapat menggunakan AI untuk membantu analisis, perancangan, penulisan kod
 
 Peserta wajib:
 
-1. Mencantumkan penggunaan AI dalam `AI_USAGE.md`.
-2. Memahami kode yang dihasilkan.
-3. Mampu menjelaskan logika perhitungan.
-4. Mampu melakukan perubahan sederhana apabila diminta tim penilai.
+1. Memahami kode yang dihasilkan.
+2. Mampu menjelaskan logika perhitungan.
+3. Mampu melakukan perubahan sederhana apabila diminta tim penilai.
 
 Penggunaan AI tidak mengurangi nilai selama peserta mampu mempertanggungjawabkan hasil pekerjaan.
 
