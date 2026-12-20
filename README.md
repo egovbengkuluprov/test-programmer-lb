@@ -53,9 +53,9 @@ Seleksi menggunakan studi kasus yang berkaitan dengan kebutuhan sistem informasi
 
 Peserta dapat membuka dokumen soal sesuai posisi yang dilamar serta studi kasus yang dipilih:
 
-1. [Laravel Fullstack Developer – E-TPP ASN](soal/01-laravel-fullstack-etpp/SOAL.md)
-2. [Laravel Fullstack Developer – E-Kinerja ASN](soal/02-laravel-fullstack-ekinerja/SOAL.md)
-3. [Flutter Mobile Developer – E-Absensi ASN](soal/03-flutter-mobile-eabsensi/SOAL.md)
+1. [Laravel Fullstack Developer – E-TPP ASN](soal/01-laravel-fullstack-etpp/soal.md)
+2. [Laravel Fullstack Developer – E-Kinerja ASN](soal/02-laravel-fullstack-ekinerja/soal.md)
+3. [Flutter Mobile Developer – E-Absensi ASN](soal/03-flutter-mobile-eabsensi/soal.md)
 
 Peserta wajib membaca seluruh instruksi dan ketentuan yang terdapat pada dokumen soal sebelum memulai pengerjaan.
 
